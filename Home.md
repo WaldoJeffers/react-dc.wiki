@@ -2,6 +2,6 @@
 
 
 ## Table of contents
-* [API reference](https://github.com/WaldoJeffers/react-dc/wiki/)
+* [API reference](https://github.com/WaldoJeffers/react-dc/wiki/API-reference)
 * Contributing *(coming soon)*
 
