@@ -9,3 +9,45 @@ then, the equivalent React component in React-dc is `<SomeChart />`, accepting a
 ```
 
 So far so good.
+
+But what happens when a dc method accepts multiple arguments, and some of them are optional? For example, the `group()` method on the BaseMixin has the following signature:
+```js
+group( [group] [, name])
+```
+
+| Name | Type | Argument | Description
+| --- | --- | --- | --- |
+| `group` | crossfilter.group | \<optional\> | |
+| `name` | String | \<optional\> | |
+
+How can you keep this flexibility regarding the way you want to pass arguments to this method in a React attribute?
+I chose the following way. For every dc method which accepts multiple arguments, you can either pass to the corresponding React attribute:
+* a single value which will be passed to the method as its first argument (types must match)
+* an `Object` whose keys are the names of the method's arguments on [dc's docs](http://dc-js.github.io/dc.js/docs/html/index.html), and values are of the same types as the arguments
+
+For example,
+```js
+// dc.js
+// group is a crossfilter group
+dc.barChart('#bar-chart').group(group)
+```
+is equivalent to:
+```jsx
+// React-dc
+// group is a crossfilter group
+<BarChart group={group} />
+```
+
+and
+```js
+// dc.js
+// group is a crossfilter group
+dc.barChart('#bar-chart').group(group, 'firstGroup')
+```
+is equivalent to:
+```jsx
+// React-dc
+// group is a crossfilter group
+<BarChart group={{group: group, name: 'firstGroup'}} />
+```
+## Charts
