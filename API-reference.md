@@ -51,3 +51,26 @@ is equivalent to:
 <BarChart group={{group: group, name: 'firstGroup'}} />
 ```
 ## Charts
+### Abstract charts
+
+Many charts share the same attributes (eg. `group`, `title`...). Thus, it makes sense to have *abstract* charts (components which share some attributes, but do not correspond to an actual visualization) from which actual charts will inherit.
+
+#### Base chart
+##### Inherited by
+* Bar Chart
+* Pie Chart
+* Row Chart
+
+##### Attributes
+| Name | Type | Required |
+| --- | --- | :---: |
+| dimension | `crossfilter.dimension` | :white_check_mark: |
+| keyAccessor | `Function` | |
+| label | `Function \| {labelFunction: Function, enableLabels: Boolean}` | |
+| filter | `any` | |
+| group | `dc.group \| {group: dc.group, name: String}` | :white_check_mark: |
+| height | `Number \| Function` | |
+| ordering | `Function` | |
+| title | `Function` | |
+| valueAccessor | `Function` | |
+| width | `Number \| Function` | |
