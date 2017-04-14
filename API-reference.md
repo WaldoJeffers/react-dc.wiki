@@ -51,15 +51,38 @@ is equivalent to:
 <BarChart group={{group: group, name: 'firstGroup'}} />
 ```
 ## Charts
-### Abstract charts
+### RowChart
+#### Attributes
+| Name | Inherited from | Type | Required |
+| --- | --- | --- | :---: |
+| **dimension** | baseMixin | `crossfilter.dimension` | :white_check_mark: |
+| **keyAccessor** | baseMixin | `Function` | |
+| **label** | baseMixin | `Function \| {labelFunction: Function, enableLabels: Boolean}` | |
+| **filter** | baseMixin | `any` | |
+| **group** | baseMixin | `dc.group \| {group: dc.group, name: String}` | :white_check_mark: |
+| **height** | baseMixin | `Number \| Function` | |
+| **ordering** | baseMixin | `Function` | |
+| **title** | baseMixin | `Function` | |
+| **valueAccessor** | baseMixin | `Function` | |
+| **width** | baseMixin | `Number \| Function` | |
+| **cap** | capMixin | `Number` | |
+| **othersGroup** | capMixin | `false \| Function` | |
+| **othersLabel** |  capMixin | `String` | |
+| **colorAccessor** | colorMixin | `Function` | |
+| **colorDomain** | colorMixin | `Array[String]` | |
+| **colors** | colorMixin | `d3.color.scale` | |
+| **linearColors** | colorMixin | `Array[Number]` | |
+| **ordinalColors** | colorMixin | `Array[String]` | |
 
-Many charts share the same attributes (eg. `group`, `title`...). Thus, it makes sense to have *abstract* charts (components which share some attributes, but do not correspond to an actual visualization) from which actual charts will inherit.
+### Mixins
 
-#### Base chart
+Many charts share the same attributes (eg. `group`, `title`...). Thus, it makes sense to have *mixins* (abstract classes which accept some attributes, but do not correspond to an actual visualization) from which actual charts will inherit their attributes.
+
+#### BaseMixin
 ##### Inherited by
-* Bar Chart
-* Pie Chart
-* Row Chart
+* BarChart
+* PieChart
+* RowChart
 
 ##### Attributes
 | Name | Type | Required |
@@ -74,3 +97,24 @@ Many charts share the same attributes (eg. `group`, `title`...). Thus, it makes 
 | title | `Function` | |
 | valueAccessor | `Function` | |
 | width | `Number \| Function` | |
+
+#### CapMixin
+##### Inherited by
+* PieChart
+* RowChart
+
+##### Attributes
+| Name | Type | Required |
+| --- | --- | :---: |
+| cap | `Number` | |
+| othersGroup | `false \| Function` | |
+| othersLabel | `String` | |
+
+#### Color mixin
+##### Inherited by
+* HeatMap
+* RowChart
+* GeoChoroplethChart
+* PieChart
+* BubbleChart
+* BoxPlot
