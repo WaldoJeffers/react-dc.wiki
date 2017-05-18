@@ -68,11 +68,20 @@ is equivalent to:
 | **cap** | capMixin | `Number` | |
 | **othersGroup** | capMixin | `false \| Function` | |
 | **othersLabel** |  capMixin | `String` | |
-| **colorAccessor** | colorMixin | `Function` | |
-| **colorDomain** | colorMixin | `Array[String]` | |
-| **colors** | colorMixin | `d3.color.scale` | |
-| **linearColors** | colorMixin | `Array[Number]` | |
-| **ordinalColors** | colorMixin | `Array[String]` | |
+| **[colorAccessor](http://dc-js.github.io/dc.js/docs/html/dc.colorMixin.html#colorAccessor__anchor)** | colorMixin | `Function` | |
+| **[colorDomain](http://dc-js.github.io/dc.js/docs/html/dc.colorMixin.html#colorAccessor__anchor)** | colorMixin | `Array[String]` | |
+| **[colors](http://dc-js.github.io/dc.js/docs/html/dc.colorMixin.html#colors__anchor)** | colorMixin | [`d3.color.scale`](https://github.com/d3/d3-3.x-api-reference/blob/master/Scales.mdd) | |
+| **[linearColors](http://dc-js.github.io/dc.js/docs/html/dc.colorMixin.html#linearColors__anchor)** | colorMixin | `Array[Number]` | |
+| **[ordinalColors](http://dc-js.github.io/dc.js/docs/html/dc.colorMixin.html#ordinalColors__anchor)** | colorMixin | `Array[String]` | |
+| **[elasticX](http://dc-js.github.io/dc.js/docs/html/dc.rowChart.html#elasticX__anchor)** | _self_ | `Boolean` | |
+| **[fixedBarBeight](http://dc-js.github.io/dc.js/docs/html/dc.rowChart.html#fixedBarHeight__anchor)** | _self_ | `Boolean \| Number ` | |
+| **[gap](http://dc-js.github.io/dc.js/docs/html/dc.rowChart.html#gap__anchor)** | _self_ | `Number` | |
+| **[labelOffsetX](http://dc-js.github.io/dc.js/docs/html/dc.rowChart.html#labelOffsetX__anchor)** | _self_ | `Number` | |
+| **[labelOffsetY](http://dc-js.github.io/dc.js/docs/html/dc.rowChart.html#labelOffsetY__anchor)** | _self_ | `Number` | |
+| **[renderTitleLabel](http://dc-js.github.io/dc.js/docs/html/dc.rowChart.html#renderTitleLabel__anchor)** | _self_ | `Boolean` | |
+| **[titleLabelOffsetX](http://dc-js.github.io/dc.js/docs/html/dc.rowChart.html#titleLabelOffsetX__anchor)** | _self_ | `Number` | |
+| **[x](http://dc-js.github.io/dc.js/docs/html/dc.rowChart.html#x__anchor)** | _self_ | [`d3 quantitative scale`](https://github.com/d3/d3-3.x-api-reference/blob/master/Quantitative-Scales.md) | |
+
 
 ### Mixins
 
